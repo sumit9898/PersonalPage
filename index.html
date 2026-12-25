@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sumit Chakrabarti — Senior Consultant &amp; YouTube Creator</title>
+    <meta
+      name="description"
+      content="Sumit Chakrabarti, Senior Consultant at Murex in Singapore and host of Sorted with Sumit. Explore my work in capital markets, DevOps and AI, and my videos on money and careers."
+    />
+    <meta name="theme-color" content="#faf6ee" />
+    <link rel="icon" href="images/icon.svg" />
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="images/portrait.webp" as="image" />
+    <script>
+      try {
+        if (localStorage.getItem("scTheme") === "night") document.documentElement.dataset.theme = "night";
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+        <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" /></symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.7" />
+        </symbol>
+        <symbol id="mail" viewBox="0 0 24 24">
+          <rect x="2" y="4.5" width="20" height="15" rx="2.5" />
+          <path d="m3 6 9 7 9-7" />
+        </symbol>
+        <symbol id="linkedin" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M20.45 1.5h-16.9A2.05 2.05 0 0 0 1.5 3.55v16.9a2.05 2.05 0 0 0 2.05 2.05h16.9a2.05 2.05 0 0 0 2.05-2.05V3.55a2.05 2.05 0 0 0-2.05-2.05ZM8 19.3H4.8V9.5H8ZM6.4 8.15a1.84 1.84 0 1 1 0-3.68 1.84 1.84 0 0 1 0 3.68ZM19.4 19.3h-3.22v-4.9c0-1.25-.26-2.22-1.58-2.22-1.43 0-1.89 1.05-1.89 2.26v4.86H9.5V9.5h3.1v1.34a3.4 3.4 0 0 1 3.12-1.61c2.78 0 3.68 1.73 3.68 4.26Z"
+          />
+        </symbol>
+        <symbol id="github" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M12 .8A11.4 11.4 0 0 0 8.4 23c.57.11.78-.25.78-.55v-2.13c-3.17.69-3.84-1.35-3.84-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.7.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.24.73-1.52-2.54-.29-5.2-1.27-5.2-5.65 0-1.25.44-2.27 1.17-3.07-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.74.11 3.03.73.8 1.17 1.82 1.17 3.07 0 4.39-2.67 5.35-5.21 5.64.41.36.77 1.05.77 2.12v3.12c0 .3.21.66.79.55A11.4 11.4 0 0 0 12 .8Z"
+          />
+        </symbol>
+        <symbol id="yt" viewBox="0 0 28 20">
+          <path
+            fill="#f32025"
+            stroke="none"
+            d="M27.4 3.2A3.6 3.6 0 0 0 24.9.7C22.7.1 14 .1 14 .1S5.3.1 3.1.7A3.6 3.6 0 0 0 .6 3.2C0 5.4 0 10 0 10s0 4.6.6 6.8a3.6 3.6 0 0 0 2.5 2.5c2.2.6 10.9.6 10.9.6s8.7 0 10.9-.6a3.6 3.6 0 0 0 2.5-2.5C28 14.6 28 10 28 10s0-4.6-.6-6.8Z"
+          />
+          <path stroke="none" fill="#fff" d="M11.2 5.8V14l7.3-4.1Z" />
+        </symbol>
+        <symbol id="moon" viewBox="0 0 24 24">
+          <path d="M21 14.4A9.5 9.5 0 0 1 9.6 3a9.3 9.3 0 1 0 11.4 11.4Z" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4.4" />
+          <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6M18.4 18.4 20 20M4 20l1.6-1.6M18.4 5.6 20 4" />
+        </symbol>
+        <symbol id="copy" viewBox="0 0 24 24">
+          <rect x="8" y="8" width="13" height="13" rx="2" />
+          <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2" />
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#intro">Skip to content</a>
+    <header>
+      <div class="container bar">
+        <a href="#home" class="logo" aria-label="Sumit Chakrabarti home">SC<span>.</span></a>
+        <nav aria-label="Main" id="nav">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#youtube">YouTube</a>
+          <a href="#beyond">Beyond work</a>
+        </nav>
+        <div class="controls">
+          <button id="theme" aria-label="Switch to night mode" title="Switch to night mode">
+            <svg><use href="#moon" /></svg>
+          </button>
+          <a class="button primary" href="#contact"
+            >Let’s talk <svg><use href="#arrow" /></svg
+          ></a>
+          <button id="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="home" aria-label="Introduction">
+        <div class="scene"></div>
+        <div class="container hero">
+          <div class="intro" id="intro">
+            <div class="hello">
+              Hey, I’m<svg viewBox="0 0 43 41" aria-hidden="true">
+                <path d="M6 21Q9 9 11 3M15 26l15-15M20 35l18-4" />
+              </svg>
+            </div>
+            <h1>Sumit<br />Chakrabarti<span>.</span></h1>
+            <p>
+              Senior Consultant at <strong>Murex</strong> in Singapore. I build AI tools for financial
+              operations and talk money and careers on <a href="#youtube">Sorted with Sumit</a>.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#experience"
+                >Explore my work <svg><use href="#down" /></svg
+              ></a>
+              <a
+                class="button secondary"
+                href="https://www.youtube.com/@sortedwithsumit"
+                target="_blank"
+                rel="noopener"
+                ><svg class="youtube-icon"><use href="#yt" /></svg>Watch on YouTube</a
+              >
+            </div>
+            <div class="links">
+              <a
+                href="https://www.linkedin.com/in/sumitchakrabartiofficial/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><svg><use href="#linkedin" /></svg
+              ></a>
+              <a href="https://github.com/sumit9898" target="_blank" rel="noopener" aria-label="GitHub"
+                ><svg><use href="#github" /></svg
+              ></a>
+              <a href="mailto:sumitgeneralmail@gmail.com" aria-label="Email Sumit"
+                ><svg><use href="#mail" /></svg
+              ></a>
+              <span class="divider"></span>
+              <span class="location"
+                ><svg><use href="#pin" /></svg>Singapore <i></i> <time id="clock">SGT</time></span
+              >
+            </div>
+          </div>
+          <svg class="flight" viewBox="0 0 340 158" aria-hidden="true">
+            <path
+              d="M5 141c60 14 169-35 147-78-16-30-70 9-29 38 39 28 117-13 154-57"
+              stroke-dasharray="7 8"
+              stroke-width="2.1"
+            />
+            <g class="plane" stroke-width="2.8" stroke-linejoin="round">
+              <path fill="var(--plane)" d="m257 36 77-30-34 68-13-25-13 10-1-17Z" />
+              <path d="m274 58 5-13 55-39-47 43m-30-13 16 6" />
+            </g>
+          </svg>
+          <img
+            class="portrait"
+            src="images/portrait.webp"
+            width="1615"
+            height="1240"
+            alt="Sumit Chakrabarti"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="tear"></div>
+      </section>
+
+      <section class="container chapter about" id="about">
+        <div class="postcard">
+          <img
+            src="images/kolkata.webp"
+            alt="Watercolor of a yellow taxi beside Howrah Bridge in Kolkata"
+            width="1100"
+            height="733"
+            loading="lazy"
+          />
+          <span>Kolkata, India</span>
+          <svg class="stamp" viewBox="0 0 132 132" aria-hidden="true">
+            <circle cx="66" cy="66" r="62" />
+            <circle cx="66" cy="66" r="58" />
+            <circle cx="66" cy="66" r="39" />
+            <path id="route" d="M19 66a47 47 0 1 1 94 0a47 47 0 1 1-94 0" stroke="none" />
+            <text><textPath href="#route" textLength="294">KOLKATA ✶ SINGAPORE ✶</textPath></text>
+            <path
+              fill="currentColor"
+              stroke="none"
+              d="M41 62 90 39 72 92l-12-19-10 7 3-13 29-23-34 20zm14 12 6-6 23-22-29 22Z"
+            />
+          </svg>
+        </div>
+        <div class="story">
+          <div class="label">About me</div>
+          <h2>From Kolkata<br />to Singapore<span>.</span></h2>
+          <p>
+            While I was in college in Kolkata, I co-founded Devriel Technologies. Our project was a cafeteria
+            management system designed to serve more than 3,000 students and staff.
+          </p>
+          <p>
+            Today I work with financial institutions across Asia-Pacific. At Murex, I help teams move to SaaS
+            and build AI agents that take repetitive tasks off our DevOps team’s plate.
+          </p>
+          <a class="text-link" href="#experience"
+            >Follow my journey <svg><use href="#down" /></svg
+          ></a>
+        </div>
+      </section>
+
+      <section class="experience" id="experience">
+        <div class="container chapter split">
+          <div>
+            <div class="label">Experience</div>
+            <h2>Where I’ve<br />worked<span>.</span></h2>
+            <p>Over five years in technology, with enterprise projects across 11 Asia-Pacific markets.</p>
+            <button class="text-link" id="markets-button" aria-haspopup="dialog">
+              Explore the 11 markets <svg><use href="#arrow" /></svg>
+            </button>
+          </div>
+          <div class="history">
+            <details open>
+              <summary>
+                <span><b>Murex</b><small>Singapore</small></span
+                ><time>2022 – Present</time>
+              </summary>
+              <div class="role">
+                <h3>Senior Consultant</h3>
+                <small>Dec 2026 – Present</small>
+                <p>
+                  I implement the Murex SaaS platform for financial institutions and build AI tools to
+                  automate DevOps workflows.
+                </p>
+              </div>
+              <div class="role">
+                <h3>Consultant</h3>
+                <small>May 2023 – Dec 2026</small>
+                <p>
+                  I led environment management for MX.3 upgrades and implementations, introduced ServiceNow
+                  for regional support, and built proofs of concept for prospective clients.
+                </p>
+              </div>
+              <div class="role">
+                <h3>Graduate Trainee</h3>
+                <small>May 2022 – May 2023</small>
+                <p>
+                  I supported clients across Asia-Pacific and learned MX.3, Linux, Bash, Git and relational
+                  databases on the job.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span><b>Cognizant</b><small>Kolkata</small></span
+                ><time>2021 – 2022</time>
+              </summary>
+              <div class="role">
+                <h3>Programmer Analyst Trainee</h3>
+                <small>Aug 2021 – May 2022</small>
+                <p>
+                  I built SharePoint sites for PepsiCo’s Commercial Engineering team in New York and worked on
+                  a React and SPFx contract management system planned for seven markets.
+                </p>
+              </div>
+              <div class="role">
+                <h3>Intern</h3>
+                <small>Feb – Jun 2021</small>
+                <p>
+                  I spent thirteen weeks learning SharePoint and delivered a project in React and TypeScript.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span><b>Devriel Technologies</b><small>Kolkata</small></span
+                ><time>2019 – 2021</time>
+              </summary>
+              <div class="role">
+                <h3>Co-founder</h3>
+                <small>Oct 2019 – Jan 2021</small>
+                <p>
+                  I managed the Gourmet Food Cafeteria Management System, designed to handle $100,000 in
+                  transactions a year for a community of more than 3,000 people.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span><b>Magus Customer Dialog</b><small>Kolkata</small></span
+                ><time>2017</time>
+              </summary>
+              <div class="role">
+                <h3>Intern</h3>
+                <small>Jun 2017</small>
+                <p>I handled processes for a leading Indian retail chain.</p>
+              </div>
+            </details>
+            <details>
+              <summary><b>Tools &amp; platforms</b></summary>
+              <div class="role">
+                <h3>Platforms &amp; operations</h3>
+                <p>Murex MX.3, Linux, Bash, Git, ServiceNow</p>
+                <h3>Databases</h3>
+                <p>Oracle, Sybase, PostgreSQL, Microsoft SQL Server</p>
+                <h3>Development</h3>
+                <p>Python, React, TypeScript, JavaScript, SharePoint SPFx, Power Automate</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="youtube" class="chapter container channel">
+        <div class="video">
+          <a
+            aria-label="Watch the latest Sorted with Sumit videos on YouTube"
+            id="play"
+            href="https://www.youtube.com/@sortedwithsumit/videos"
+            target="_blank"
+            rel="noopener"
+            ><img
+              loading="lazy"
+              src="images/studio.webp"
+              width="1200"
+              height="675"
+              alt="Illustration of a podcast microphone and a laptop" /><svg viewBox="0 0 28 20">
+              <use href="#yt" /></svg
+          ></a>
+        </div>
+        <div>
+          <div class="label">YouTube</div>
+          <h2>Sorted with Sumit<span>.</span></h2>
+          <p>
+            How do you manage your first salary? Is a side hustle worth your weekends? On my channel, I talk
+            about the money and career decisions young Indians face in their twenties.
+          </p>
+          <a
+            class="button primary"
+            href="https://www.youtube.com/@sortedwithsumit?sub_confirmation=1"
+            target="_blank"
+            rel="noopener"
+            >Subscribe on YouTube <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </section>
+
+      <section class="chapter container split" id="beyond">
+        <div>
+          <div class="label">Beyond work</div>
+          <h2>Always<br />curious<span>.</span></h2>
+          <p>
+            I grew up on quizzes and debates in Kolkata. These days, I study global markets and portfolio
+            construction. I also sing and play guitar, which I taught myself with YouTube lessons.
+          </p>
+          <p>I speak English, Bengali and Hindi.</p>
+          <button class="button primary quiz-button" aria-haspopup="dialog">
+            Try my 3-question quiz <svg><use href="#arrow" /></svg>
+          </button>
+        </div>
+        <div>
+          <details open>
+            <summary><b>Quizzes &amp; debates</b></summary>
+            <ul class="wins">
+              <li>
+                <span>Parampara Quiz<small>Winner · Atmadweep Quiz Club</small></span
+                >2019
+              </li>
+              <li>
+                <span>Ingenious Fain<small>Winner · J.D. Birla Institute</small></span
+                >2018
+              </li>
+              <li>
+                <span>NTPC Electron Quiz<small>Third in Kolkata · National finalist</small></span
+                >2018
+              </li>
+              <li>
+                <span>Some Like It Correct<small>Winner · Jadavpur University</small></span
+                >2017
+              </li>
+              <li>
+                <span>Jefferson Debates<small>Third · US Consulate General, Kolkata and iLead</small></span
+                >2017
+              </li>
+              <li>
+                <span>Face Off<small>Third · IIEST Shibpur</small></span
+                >2017
+              </li>
+            </ul>
+          </details>
+          <details id="education">
+            <summary><b>Education</b></summary>
+            <div class="role">
+              <h3>Heritage Institute of Technology, Kolkata</h3>
+              <small>BTech in Computer Engineering · 2017 – 2021</small>
+              <p>
+                I helped run the Heritage Parliamentary Debate and Heritage Quiz Festival in 2018 and
+                organised the Biz-Tech Quiz in 2019.
+              </p>
+            </div>
+            <div class="role">
+              <h3>Don Bosco School, Park Circus</h3>
+              <small>Science · 2014 – 2016</small>
+              <p>
+                I joined the school quiz team, ran events for the Quiz and Dramatics clubs and won
+                inter-school competitions in both.
+              </p>
+            </div>
+            <div class="role">
+              <h3>Don Bosco School, Liluah</h3>
+              <small>ICSE · 2014</small>
+              <p>I topped my school in the ICSE exams with 95.4%.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="scene"></div>
+      <div class="tear"></div>
+      <div class="container">
+        <div class="label">Get in touch</div>
+        <h2>Let’s talk<span>.</span></h2>
+        <p>Fintech, AI, a video idea or a good quiz question?</p>
+        <div class="email">
+          <a href="mailto:sumitgeneralmail@gmail.com">sumitgeneralmail@gmail.com</a
+          ><button aria-label="Copy email address" title="Copy email address" id="copy-email">
+            <svg><use href="#copy" /></svg></button
+          ><span role="status"></span>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/sumitchakrabartiofficial/" target="_blank" rel="noopener"
+            >LinkedIn <svg><use href="#arrow" /></svg
+          ></a>
+          <a href="https://github.com/sumit9898" target="_blank" rel="noopener"
+            >GitHub <svg><use href="#arrow" /></svg
+          ></a>
+          <a href="https://www.youtube.com/@sortedwithsumit" target="_blank" rel="noopener"
+            >YouTube <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <div class="end">
+          <small>© 2026 Sumit Chakrabarti</small
+          ><a href="#home" aria-label="Back to top"
+            ><svg><use href="#down" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="markets" aria-labelledby="markets-title">
+      <button aria-label="Close" class="close">×</button>
+      <div class="label">Asia-Pacific</div>
+      <h2 id="markets-title">11 markets<span>.</span></h2>
+      <p>Based in Singapore, I’ve delivered Murex projects for financial institutions across the region.</p>
+      <div class="atlas">
+        <div class="map">
+          <svg viewBox="0 0 500 500" aria-hidden="true">
+            <g>
+              <path d="M215 263Q215 263 215 263" />
+              <circle cx="215" cy="263" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q365.4 302.6 447 435" />
+              <circle cx="447" cy="435" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q207.9 156.8 276 75" />
+              <circle cx="276" cy="75" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q219.4 201.5 265 160" />
+              <circle cx="265" cy="160" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q156.2 226.2 139 159" />
+              <circle cx="139" cy="159" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q229.9 278.5 230 300" />
+              <circle cx="230" cy="300" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q268.9 144 390 95" />
+              <circle cx="390" cy="95" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q208.2 260.5 205 254" />
+              <circle cx="205" cy="254" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q236.1 151.9 328 86" />
+              <circle cx="328" cy="86" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q194.8 235.7 199 202" />
+              <circle cx="199" cy="202" r="5" />
+            </g>
+            <g>
+              <path d="M215 263Q200.8 213 225 167" />
+              <circle cx="225" cy="167" r="5" />
+            </g>
+          </svg>
+          <div class="local-time" aria-live="polite"></div>
+        </div>
+        <div class="markets">
+          <button data-city="Singapore" data-zone="Asia/Singapore" aria-pressed="true">Singapore</button
+          ><button data-city="Sydney" data-zone="Australia/Sydney" aria-pressed="false">Australia</button
+          ><button data-city="Beijing" data-zone="Asia/Shanghai" aria-pressed="false">China</button
+          ><button data-city="Hong Kong" data-zone="Asia/Hong_Kong" aria-pressed="false">Hong Kong</button
+          ><button data-city="Kolkata" data-zone="Asia/Kolkata" aria-pressed="false">India</button
+          ><button data-city="Jakarta" data-zone="Asia/Jakarta" aria-pressed="false">Indonesia</button
+          ><button data-city="Tokyo" data-zone="Asia/Tokyo" aria-pressed="false">Japan</button
+          ><button data-city="Kuala Lumpur" data-zone="Asia/Kuala_Lumpur" aria-pressed="false">
+            Malaysia</button
+          ><button data-city="Seoul" data-zone="Asia/Seoul" aria-pressed="false">South Korea</button
+          ><button data-city="Bangkok" data-zone="Asia/Bangkok" aria-pressed="false">Thailand</button
+          ><button data-city="Hanoi" data-zone="Asia/Ho_Chi_Minh" aria-pressed="false">Vietnam</button>
+        </div>
+      </div>
+      <p>I’ve also collaborated with colleagues in New York, Paris and Beirut.</p>
+    </dialog>
+    <dialog id="quiz" aria-labelledby="question">
+      <button aria-label="Close quiz" class="close">×</button>
+      <div class="label" id="progress"></div>
+      <h2 id="question" tabindex="-1"></h2>
+      <div id="choices"></div>
+      <p id="answer" role="status"></p>
+      <button id="next" class="button primary">Next question</button>
+    </dialog>
+  </body>
+</html>
